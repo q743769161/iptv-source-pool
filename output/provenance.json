@@ -326,9 +326,6 @@
   "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8": [
     "iptv-org"
   ],
-  "http://192.99.186.30/stream/251/index.m3u8": [
-    "iptv-org"
-  ],
   "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8": [
     "iptv-org"
   ],
@@ -1136,6 +1133,48 @@
   "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8": [
     "iptv-org"
   ],
+  "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8": [
+    "iptv-org"
+  ],
+  "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8": [
+    "iptv-org"
+  ],
   "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8": [
     "iptv-org"
   ],
@@ -1746,6 +1785,9 @@
     "iptv-org"
   ],
   "https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv": [
+    "iptv-org"
+  ],
+  "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8": [
     "iptv-org"
   ],
   "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8": [
@@ -3125,7 +3167,7 @@
   "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8": [
     "iptv-org"
   ],
-  "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8": [
+  "http://66.102.126.10:8000/play/a01e/index.m3u8": [
     "iptv-org"
   ],
   "https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8": [
@@ -3233,7 +3275,7 @@
   "https://mcncdndigital.com/worldpunjabitv/index.m3u8": [
     "iptv-org"
   ],
-  "https://mcncdndigital.com/balleballetv/index.m3u8": [
+  "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8": [
     "iptv-org"
   ],
   "http://194.50.51.34/playlist.m3u8": [
@@ -3737,9 +3779,6 @@
   "http://93.86.254.37:52935/live/web/playlist.m3u8": [
     "iptv-org"
   ],
-  "http://78.62.9.23:55555/Belsat": [
-    "iptv-org"
-  ],
   "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8": [
     "iptv-org"
   ],
@@ -3944,7 +3983,7 @@
   "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8": [
     "iptv-org"
   ],
-  "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8": [
+  "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8": [
     "iptv-org"
   ],
   "https://bhrtstream.bhtelecom.ba/bhrtportal.m3u8": [
@@ -5318,6 +5357,9 @@
   "https://canal.mediaserver.com.co/live/cinedios.m3u8": [
     "iptv-org"
   ],
+  "https://canalcoin.garjim.es/hls/directo.m3u8": [
+    "iptv-org"
+  ],
   "http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8": [
     "iptv-org"
   ],
@@ -5358,6 +5400,9 @@
     "iptv-org"
   ],
   "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8": [
+    "iptv-org"
+  ],
+  "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8": [
     "iptv-org"
   ],
   "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8": [
@@ -5793,6 +5838,9 @@
     "iptv-org"
   ],
   "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8": [
+    "iptv-org"
+  ],
+  "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8": [
     "iptv-org"
   ],
   "http://212.5.144.156:8080/cartoon/index.m3u8": [
@@ -7541,6 +7589,9 @@
   "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8": [
     "iptv-org"
   ],
+  "https://edge.enhdtv.com/conectatel/index.m3u8": [
+    "iptv-org"
+  ],
   "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8": [
     "iptv-org"
   ],
@@ -7869,6 +7920,9 @@
     "iptv-org"
   ],
   "http://stream.cammonitorplus.net/1712/index.m3u8": [
+    "iptv-org"
+  ],
+  "https://stream.ottlive.co.in/ctv/index.m3u8": [
     "iptv-org"
   ],
   "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8": [
@@ -8543,9 +8597,6 @@
   "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8": [
     "iptv-org"
   ],
-  "http://92.5.166.217:3000/direct/2467663593": [
-    "iptv-org"
-  ],
   "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8": [
     "iptv-org"
   ],
@@ -8565,6 +8616,9 @@
     "iptv-org"
   ],
   "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm": [
+    "iptv-org"
+  ],
+  "https://dokagents.site/live/digiworld/mono.m3u8": [
     "iptv-org"
   ],
   "https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8": [
@@ -9134,6 +9188,9 @@
   "http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8": [
     "iptv-org"
   ],
+  "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8": [
+    "iptv-org"
+  ],
   "http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8": [
     "iptv-org"
   ],
@@ -9275,7 +9332,7 @@
   "https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8": [
     "iptv-org"
   ],
-  "https://fta.ektv.in/live/159/master.m3u8": [
+  "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8": [
     "iptv-org"
   ],
   "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion": [
@@ -9375,6 +9432,9 @@
     "iptv-org"
   ],
   "https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8": [
+    "iptv-org"
+  ],
+  "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8": [
     "iptv-org"
   ],
   "https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8": [
@@ -9480,6 +9540,9 @@
     "iptv-org"
   ],
   "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8": [
+    "iptv-org"
+  ],
+  "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8": [
     "iptv-org"
   ],
   "https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8": [
@@ -9711,6 +9774,9 @@
     "iptv-org"
   ],
   "http://181.78.12.119:16123/play/ch33/index.m3u8": [
+    "iptv-org"
+  ],
+  "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8": [
     "iptv-org"
   ],
   "https://edge.essastream.com/enntivision/playlist.m3u8": [
@@ -10388,7 +10454,7 @@
   "http://46.32.176.50/extremesport/index.m3u8": [
     "iptv-org"
   ],
-  "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8": [
+  "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts": [
     "iptv-org"
   ],
   "http://15.204.246.24:8080/F10HD/index.m3u8": [
@@ -11214,6 +11280,9 @@
     "iptv-org"
   ],
   "https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8": [
+    "iptv-org"
+  ],
+  "https://31u.duckdns.org/hls/stream.m3u8": [
     "iptv-org"
   ],
   "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8": [
@@ -12059,7 +12128,7 @@
   "https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8": [
     "iptv-org"
   ],
-  "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8": [
+  "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8": [
     "iptv-org"
   ],
   "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8": [
@@ -13017,6 +13086,9 @@
     "iptv-org"
   ],
   "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8": [
+    "iptv-org"
+  ],
+  "https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8": [
     "iptv-org"
   ],
   "https://server.asilivehd.com:3333/live/huilatvlive.m3u8": [
@@ -14177,6 +14249,9 @@
   "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8": [
     "iptv-org"
   ],
+  "https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8": [
+    "iptv-org"
+  ],
   "http://173.249.60.54/hls/jubilotv.m3u8": [
     "iptv-org"
   ],
@@ -14547,6 +14622,9 @@
     "iptv-org"
   ],
   "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8": [
     "iptv-org"
   ],
   "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8": [
@@ -16739,6 +16817,9 @@
   "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8": [
     "iptv-org"
   ],
+  "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8": [
+    "iptv-org"
+  ],
   "https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8": [
     "iptv-org"
   ],
@@ -16851,6 +16932,9 @@
     "iptv-org"
   ],
   "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8": [
+    "iptv-org"
+  ],
+  "https://edge.enhdtv.com/8220/index.m3u8": [
     "iptv-org"
   ],
   "http://45.167.1.138:8000/play/a02b": [
@@ -19466,6 +19550,9 @@
   "https://live.novosadska.tv/hls/mystream.m3u8": [
     "iptv-org"
   ],
+  "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8": [
+    "iptv-org"
+  ],
   "http://stream.mcquack.net/157/index.m3u8": [
     "iptv-org"
   ],
@@ -20546,7 +20633,7 @@
   "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8": [
     "iptv-org"
   ],
-  "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8": [
+  "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8": [
     "iptv-org"
   ],
   "http://181.78.8.199:8000/play/a0bt/index.m3u8": [
@@ -22457,6 +22544,9 @@
   "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8": [
     "iptv-org"
   ],
+  "https://dokagents.site/live/primacomedy/mono.m3u8": [
+    "iptv-org"
+  ],
   "http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8": [
     "iptv-org"
   ],
@@ -22584,6 +22674,9 @@
     "iptv-org"
   ],
   "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://dokagents.site/live/procinema/mono.m3u8": [
     "iptv-org"
   ],
   "http://hls127.freeott.top:8080/ProLubovHD/video.m3u8": [
@@ -23061,9 +23154,6 @@
     "iptv-org"
   ],
   "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8": [
-    "iptv-org"
-  ],
-  "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8": [
     "iptv-org"
   ],
   "https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8": [
@@ -24120,6 +24210,9 @@
     "iptv-org"
   ],
   "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8": [
     "iptv-org"
   ],
   "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8": [
@@ -25223,6 +25316,9 @@
   "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8": [
     "iptv-org"
   ],
+  "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8": [
+    "iptv-org"
+  ],
   "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8": [
     "iptv-org"
   ],
@@ -26286,6 +26382,9 @@
     "iptv-org"
   ],
   "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8": [
+    "iptv-org"
+  ],
+  "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts": [
     "iptv-org"
   ],
   "http://92.118.39.47:8081/skyarena/index.m3u8": [
@@ -27581,16 +27680,82 @@
   "https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8": [
     "iptv-org"
   ],
-  "http://stream.mcquack.net/436/index.m3u8": [
+  "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8": [
     "iptv-org"
   ],
-  "http://stream.mcquack.net/435/index.m3u8": [
+  "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8": [
     "iptv-org"
   ],
-  "https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8": [
+  "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8": [
     "iptv-org"
   ],
-  "http://stream.mcquack.net/444/index.m3u8": [
+  "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "http://138.201.201.47/playlist.php?id=suspilne-donbas": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8": [
     "iptv-org"
   ],
   "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Shutel)/index.m3u8": [
@@ -29315,7 +29480,7 @@
   "http://186.33.57.100:8000/play/a27r/index.m3u8": [
     "iptv-org"
   ],
-  "http://168.196.127.137:6001/play/a0ay/index.m3u8": [
+  "http://186.33.57.100:8000/play/a2r7/index.m3u8": [
     "iptv-org"
   ],
   "https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8": [
@@ -29712,6 +29877,9 @@
     "iptv-org"
   ],
   "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8": [
     "iptv-org"
   ],
   "https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8": [
@@ -30213,6 +30381,9 @@
     "iptv-org"
   ],
   "https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://nimble.tuyapro.es/app/tv/playlist.m3u8": [
     "iptv-org"
   ],
   "https://tv1.cloudcdn.bg/temp/livestream.m3u8": [
@@ -31809,6 +31980,15 @@
     "iptv-org"
   ],
   "http://45.187.0.19:9090/tvusa/index.m3u8": [
+    "iptv-org"
+  ],
+  "http://194.213.121.1:4321/udp/228.0.3.174:1234": [
+    "iptv-org"
+  ],
+  "http://194.213.121.1:4321/udp/228.0.3.173:1234": [
+    "iptv-org"
+  ],
+  "http://194.213.121.1:4321/udp/228.0.3.175:1234": [
     "iptv-org"
   ],
   "http://tvoetv.space:8080/tvoetv_humor/index.m3u8": [
@@ -33953,6 +34133,9 @@
   "http://110.153.180.106:55555/out_2/index.m3u8": [
     "iptv-org"
   ],
+  "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": [
+    "iptv-org"
+  ],
   "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1": [
     "iptv-org"
   ],
@@ -34257,6 +34440,9 @@
     "iptv-org"
   ],
   "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8": [
+    "iptv-org"
+  ],
+  "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8": [
     "iptv-org"
   ],
   "https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8": [
